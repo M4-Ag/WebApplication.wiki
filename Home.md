@@ -1,7 +1,7 @@
 # Requerimientos
-## Java v8, build 1.8.0_291-b10
-## Base de datos MySQL
-## TomCat v9.0
+* Java v8, build 1.8.0_291-b10
+* Base de datos MySQL
+* TomCat v9.0
 
 # Roadmap
 El diseño y estructura de la página principal, así como el de las paginas dependientes con las opciones que estarán disponibles, ha sido completada. Es posible navegar entre ellas para darse una idea del flujo que tendrá la aplicación web. 
